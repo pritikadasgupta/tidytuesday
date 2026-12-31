@@ -254,7 +254,7 @@ penguins_corr <- penguins %>%
   rearrange()
 penguins_corr
 
-enguins %>%
+penguins %>%
   select(species, body_mass_g, ends_with("_mm")) %>%
   GGally::ggpairs(aes(color = species),
                   columns = c("flipper_length_mm", "body_mass_g",
